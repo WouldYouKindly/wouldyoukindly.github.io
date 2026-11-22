@@ -2,6 +2,7 @@
 layout: default
 title: Wishlist
 permalink: /wishlist/
+canonical_url: https://alexeywastaken.com/wishlist/
 ---
 
 # Wishlist
