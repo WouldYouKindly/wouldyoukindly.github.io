@@ -26,14 +26,14 @@ Below are things that I plan to read at some point:
 - [The Hammer Blow: How 10 Women Disarmed a War Plane](https://www.amazon.co.uk/dp/094640920X/) by Andrea Needham
 - [A History of the World in 47 Borders](https://www.amazon.co.uk/dp/B0CC8W13S6/) by Jonn Elledge
 - [Careless People](https://www.amazon.co.uk/dp/B0DZD18WRP/) by Sarah Wynn-Williams
-- [The Road to Freedom: Economics and the Good Society](https://www.amazon.co.uk/dp/B0CKDYB73G/) by Joseph E. Stiglitz
+- [The Road to Freedom](https://www.amazon.co.uk/dp/B0CKDYB73G/) by Joseph E. Stiglitz
 - [Existential Kink](https://www.amazon.co.uk/dp/B081QV19DW/) by Carolyn Elliott PhD, Blackstone Publishing
-- [Economics: The User's Guide: A Pelican Introduction](https://www.amazon.co.uk/dp/0718197038/) by Ha-Joon Chang
+- [Economics: The User's Guide](https://www.amazon.co.uk/dp/0718197038/) by Ha-Joon Chang
 - [The Awakening Body](https://www.amazon.co.uk/dp/1611803713/) by Reginald A. Ray
-- [On Food and Cooking: The Science and Lore of the Kitchen](https://www.amazon.co.uk/dp/0684800012/) by Harold McGee
-- [Save the Cat!: The Last Book on Screenwriting You'll Ever Need](https://www.amazon.co.uk/dp/B07BKSS4MJ/) by Blake Snyder, George Newbern
+- [On Food and Cooking](https://www.amazon.co.uk/dp/0684800012/) by Harold McGee
+- [Save the Cat!](https://www.amazon.co.uk/dp/B07BKSS4MJ/) by Blake Snyder, George Newbern
 - [Dictionary of Fine Distinctions: Nuances, Niceties, and Subtle Shades of Meaning](https://www.amazon.co.uk/dp/1454952350/)
-- [Zoobiquity: The Astonishing Connection Between Human and Animal Health](https://www.amazon.co.uk/dp/0307477436/) by Barbara Natterson-Horowitz, Kathryn Bowers
+- [Zoobiquity](https://www.amazon.co.uk/dp/0307477436/) by Barbara Natterson-Horowitz, Kathryn Bowers
 - [Your Inner Fish](https://www.amazon.co.uk/dp/0141027584/) by Neil Shubin
 - [The Book of Why: The New Science of Cause and Effect](https://www.amazon.co.uk/dp/0141982411/) by Judea Pearl, Dana Mackenzie
 - [Epidemiology: A Very Short Introduction](https://www.amazon.co.uk/dp/B096HRSVDK/) by Rodolfo Saracci, Paul Hecht
@@ -44,7 +44,7 @@ Below are things that I plan to read at some point:
 - [Insanely Simple](https://www.amazon.co.uk/dp/067092119X/) by Ken Segall
 - [Words That Work: It's Not What You Say, It's What People Hear](https://www.amazon.co.uk/dp/1401302599/) by Dr. Frank Luntz
 - [Don't Be Such a Scientist, Second Edition: Talking Substance in an Age of Style](https://www.amazon.co.uk/dp/1610919173/) by Randy Olson
-- [The End of Overeating: Taking Control of Our Insatiable Appetite](https://www.amazon.co.uk/dp/014104781X/) by David A. Kessler
+- [The End of Overeating](https://www.amazon.co.uk/dp/014104781X/) by David A. Kessler
 - [Dostadning: The Gentle Art of Swedish Death Cleaning](https://www.amazon.co.uk/dp/1786891107/) by Margareta Magnusson
 - [Want: Sexual Fantasies by Anonymous](https://www.amazon.co.uk/dp/B0CWB2WCVZ/) by Gillian Anderson
 - [In Defense of Food: An Eater's Manifesto](https://www.amazon.co.uk/dp/B079TM1NRS/) by Scott Brick, Michael Pollan
@@ -54,7 +54,7 @@ Below are things that I plan to read at some point:
 - [The Dictionary of Obscure Sorrows](https://www.amazon.co.uk/dp/1501153641/) by John Koenig
 - [Games: Agency As Art (Thinking Art)](https://www.amazon.co.uk/dp/0190052082/) by C. Thi Nguyen
 - [Disciplined Minds: A Critical Look at Salaried Professionals and the Soul-battering System That Shapes Their Lives](https://www.amazon.co.uk/dp/0742516857/) by Jeff Schmidt
-- [The Dream of Reason: A History of Western Philosophy from the Greeks to the Renaissance](https://www.amazon.co.uk/dp/0141983841/) by Anthony Gottlieb
+- [The Dream of Reason](https://www.amazon.co.uk/dp/0141983841/) by Anthony Gottlieb
 - [Debunking Economics: The Naked Emperor Dethroned?](https://www.amazon.co.uk/dp/1848139926/) by Professor Steve Keen
 - [How To Do Nothing: Resisting the Attention Economy](https://www.amazon.co.uk/dp/1612198554/) by Jenny Odell
 - [Patterns, Thinking and Cognition: A Theory of Judgement](https://www.amazon.co.uk/dp/0226505278/) by Howard Margolis
