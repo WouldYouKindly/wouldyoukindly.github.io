@@ -6,16 +6,9 @@ permalink: /wishlist/
 
 # Wishlist
 
-## Disclaimer
-
-I don't want more things - on the opposite, I'm actively trying to get rid of stuff I don't
-use. Having said that, there are a few things I would enjoy having or trying out.
-
 ## Books
 
-I like books on politics, sociology, philosophy (especially post-modern, but preferrably less dense than
-Derrida...), history (I'd love a book about the history of the burger!) But honestly, any good non-fiction
-will make me happy. Below are things that I plan to read at some point:
+Below are things that I plan to read at some point:
 
 - [Theory of Literature (The Open Yale Courses Series)](https://www.amazon.co.uk/dp/B007R5DS4G/) by Paul H. Fry
 - [Ideas Have Consequences: Expanded Edition](https://www.amazon.co.uk/dp/B00FHTY1V8/) by Richard M. Weaver, Roger Kimball
@@ -135,23 +128,14 @@ will make me happy. Below are things that I plan to read at some point:
 
 ## Stuff
 
-I like stuff that makes life a bit easier. If you have a good recommendation, sharing it with me
+I like stuff that makes life easier. If you have a good recommendation, sharing it with me
 is as good as buying!
 
-- [Waterproof reversible blanket](https://www.amazon.co.uk/dp/B0CJBBTZM5/) - £40
 - [Adult bib (I'm a pig)](https://www.amazon.co.uk/dp/B00CTNM1SK/)
 - [Tea infuser](https://www.amazon.co.uk/dp/B01BPPSBTK/) - £20
-- [Fogless shower mirror](https://www.amazon.co.uk/dp/B071WMZTZH/) - £20
-- [Spirulina powder](https://www.amazon.co.uk/dp/B0065VDO4C/) - £10
-- [BYOMA Melting Balm Facial Cleanser](https://www.amazon.co.uk/dp/B0C7CB452S/) - £20
-- [First Aid Beauty Ultra Repair Cream](https://www.amazon.co.uk/dp/B08BL22L6Y/) - £40
-- [Body Retinol](https://www.amazon.co.uk/dp/B09WJBD9KM/)
-- [Biossance Squalane + Marine Algae Eye Cream](https://www.amazon.co.uk/dp/B07YS9SY4R/)
-- [The INKEY List Caffeine Eye Cream](https://www.amazon.co.uk/dp/B09N9ZV34Z/) - £10
-- [Food storage containers](https://www.amazon.co.uk/dp/B07YLF9ZJ9/) - £30
-- [Under-shelf spice rack](https://www.amazon.co.uk/dp/B07R4P8JT6/) - £20
-- [TVP chunks](https://www.amazon.co.uk/dp/B08GDHJKR3/) - £10
-- [Mini salad spinner](https://www.amazon.co.uk/dp/B000YJB8YE/) - £20
-- [Digestive enzyme supplement](https://www.amazon.co.uk/dp/B0012QPZXS/)
 - [Fancy adjustable dumbbell](https://www.amazon.co.uk/dp/B0BZHH5GWL/) - £130
-- [USB-C MagSafe charging station](https://www.amazon.co.uk/dp/B0CV4VG2L1/) - £80
+<!--- [Food storage containers](https://www.amazon.co.uk/dp/B07YLF9ZJ9/) - £30-->
+<!--- [Under-shelf spice rack](https://www.amazon.co.uk/dp/B07R4P8JT6/) - £20-->
+<!--- [TVP chunks](https://www.amazon.co.uk/dp/B08GDHJKR3/) - £10-->
+<!--- [Mini salad spinner](https://www.amazon.co.uk/dp/B000YJB8YE/) - £20-->
+<!--- [Digestive enzyme supplement](https://www.amazon.co.uk/dp/B0012QPZXS/)-->
