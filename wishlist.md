@@ -127,6 +127,9 @@ Below are things that I plan to read at some point:
 <!-- Rec by Rob at PP -->
 - [Fires in the Night](https://www.waterstones.com/book/fires-in-the-night/matthew-wolfe/9780008608293) by Matthew Wolfe
 
+<!-- Rec by Ian Shapiro -->
+- [The House of Morgan](https://www.waterstones.com/book/the-house-of-morgan/ron-chernow/9780802144652)
+
 ## Stuff
 
 I like stuff that makes life easier. If you have a good recommendation, sharing it with me
